@@ -1,6 +1,5 @@
 #/*
- * mGui- mgui_common_defs.h
- * Copyright (c) 2026 mGui.dev
+ * mgui.dev- mgui_common_defs.h
  * Licensed under the MIT License.
  * See LICENSE file for details.
  */
