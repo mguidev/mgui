@@ -1,0 +1,240 @@
+{
+  "type": "screen",
+  "name": "screen1",
+  "x": 0, "y": 0, "w": 480, "h": 320,
+  "color": "0x0D1B2A",
+
+  "elements": [
+
+    {
+      "type": "box", "name": "Header",
+      "x": 0, "y": 0, "w": 480, "h": 26,
+      "color": "0x0A3D62",
+      "children": [
+        { "type": "label",  "name": "AppTitle",
+          "x": 10, "y": 0,  "w": 180, "h": 26,
+          "color": "0xFFFFFF", "text": "Smart Control Panel",
+          "bg_color": "0x0A3D62",
+          "align": "MGUI_ALIGN_CENTER_V", "align_offset": { "x": 0, "y": 0 } },
+        { "type": "button", "name": "BtnStats",
+          "x": 200, "y": 0, "w": 50, "h": 18,
+          "color": "0xFF6B35",
+          "btn_text": "STATS", "btn_text_color": "0xFFFFFF", "btn_radius": 4,
+          "align": "MGUI_ALIGN_CENTER_V", "align_offset": { "x": 0, "y": 0 } },
+        { "type": "button", "name": "BtnGauge",
+          "x": 254, "y": 0, "w": 54, "h": 18,
+          "color": "0xA855F7",
+          "btn_text": "GAUGE", "btn_text_color": "0xFFFFFF", "btn_radius": 4,
+          "align": "MGUI_ALIGN_CENTER_V", "align_offset": { "x": 0, "y": 0 } },
+        { "type": "label",  "name": "LiveLabel",
+          "x": 354, "y": 0, "w": 36, "h": 26,
+          "color": "0x00FF88", "text": "LIVE", "bg_color": "0x0A3D62",
+          "align": "MGUI_ALIGN_CENTER_V", "align_offset": { "x": 0, "y": 0 } },
+        { "type": "circle", "name": "StatusDot",
+          "x": 0, "y": 0, "radius": 7, "color": "0x00FF88",
+          "align": "MGUI_ALIGN_CENTER_RIGHT", "align_offset": { "x": -10, "y": 0 } }
+      ]
+    },
+
+    {
+      "type": "box", "name": "SwitchCard",
+      "x": 2, "y": 28, "w": 148, "h": 132,
+      "color": "0x162031",
+      "corner": { "radius": 8, "filled": true },
+      "border": { "color": "0x243550", "width": 1 },
+      "children": [
+        { "type": "label", "name": "LblSwitches",
+          "x": 0, "y": 0, "w": 90, "h": 20,
+          "color": "0x00D4FF", "text": "Switches", "bg_color": "0x162031",
+          "align": "MGUI_ALIGN_TOP_LEFT", "align_offset": { "x": 8, "y": 6 } },
+
+        { "type": "toggle", "name": "TogWifi",
+          "x": 8, "y": 26, "w": 54, "h": 22, "color": "0x00D4FF",
+          "toggle_checked": true,
+          "toggle_colors": { "on": "0x00D4FF", "off": "0x2A3F5A", "knob": "0xFFFFFF" } },
+        { "type": "label", "name": "LblWifi",
+          "x": 66, "y": 26, "w": 60, "h": 20,
+          "color": "0xCCCCCC", "text": "WiFi", "bg_color": "0x162031" },
+        { "type": "circle", "name": "WifiLed", "x": 0, "y": 37, "radius": 5, "color": "0x00D4FF",
+          "align": "MGUI_ALIGN_TOP_RIGHT", "align_offset": { "x": -6, "y": 37 } },
+
+        { "type": "toggle", "name": "TogBT",
+          "x": 8, "y": 54, "w": 54, "h": 22, "color": "0x7777FF",
+          "toggle_checked": true,
+          "toggle_colors": { "on": "0x7777FF", "off": "0x2A3F5A", "knob": "0xFFFFFF" } },
+        { "type": "label", "name": "LblBT",
+          "x": 66, "y": 54, "w": 60, "h": 20,
+          "color": "0xCCCCCC", "text": "Bluetooth", "bg_color": "0x162031" },
+        { "type": "circle", "name": "BtLed", "x": 0, "y": 65, "radius": 5, "color": "0x7777FF",
+          "align": "MGUI_ALIGN_TOP_RIGHT", "align_offset": { "x": -6, "y": 65 } },
+
+        { "type": "toggle", "name": "TogAlert",
+          "x": 8, "y": 82, "w": 54, "h": 22, "color": "0xFF4757",
+          "toggle_checked": false,
+          "toggle_colors": { "on": "0xFF4757", "off": "0x2A3F5A", "knob": "0xFFFFFF" } },
+        { "type": "label", "name": "LblAlert",
+          "x": 66, "y": 82, "w": 60, "h": 20,
+          "color": "0xCCCCCC", "text": "Alerts", "bg_color": "0x162031" },
+        { "type": "circle", "name": "AlertLed", "x": 0, "y": 93, "radius": 5, "color": "0x2A3F5A",
+          "align": "MGUI_ALIGN_TOP_RIGHT", "align_offset": { "x": -6, "y": 93 } }
+      ]
+    },
+
+    {
+      "type": "box", "name": "SettingsCard",
+      "x": 2, "y": 162, "w": 148, "h": 130,
+      "color": "0x162031",
+      "corner": { "radius": 8, "filled": true },
+      "border": { "color": "0x243550", "width": 1 },
+      "children": [
+        { "type": "label", "name": "LblSettings",
+          "x": 0, "y": 0, "w": 90, "h": 26,
+          "color": "0x00FF88", "text": "Settings", "bg_color": "0x162031",
+          "align": "MGUI_ALIGN_TOP_LEFT", "align_offset": { "x": 8, "y": 6 } },
+        { "type": "radio", "name": "RbAuto",
+          "x": 8, "y": 30, "w": 132, "h": 22, "color": "0x00FF88",
+          "rb_text": "Auto Control", "group": "ctrlMode", "rb_checked": true },
+        { "type": "radio", "name": "RbManual",
+          "x": 8, "y": 52, "w": 132, "h": 22, "color": "0x00FF88",
+          "rb_text": "Manual", "group": "ctrlMode", "rb_checked": false },
+        { "type": "checkbox", "name": "ChkDark",
+          "x": 8, "y": 80, "w": 132, "h": 22, "color": "0xA855F7",
+          "cb_text": "Dark Mode", "checked": true },
+        { "type": "checkbox", "name": "ChkSound",
+          "x": 8, "y": 106, "w": 132, "h": 22, "color": "0xA855F7",
+          "cb_text": "Sound", "checked": false }
+      ]
+    },
+
+    {
+      "type": "box", "name": "LevelsCard",
+      "x": 152, "y": 28, "w": 164, "h": 130,
+      "color": "0x162031",
+      "corner": { "radius": 8, "filled": true },
+      "border": { "color": "0x243550", "width": 1 },
+      "children": [
+        { "type": "label", "name": "LblLevels",
+          "x": 0, "y": 0, "w": 90, "h": 20,
+          "color": "0xFFD700", "text": "Levels", "bg_color": "0x162031",
+          "align": "MGUI_ALIGN_TOP_LEFT", "align_offset": { "x": 8, "y": 6 } },
+
+        { "type": "label", "name": "LblBright",
+          "x": 0, "y": 0, "w": 90, "h": 20,
+          "color": "0x888888", "text": "Brightness", "bg_color": "0x162031",
+          "align": "MGUI_ALIGN_TOP_LEFT", "align_offset": { "x": 8, "y": 24 } },
+        { "type": "slider", "name": "SlBright",
+          "x": 8, "y": 46, "w": 148, "h": 18, "color": "0x162031",
+          "value": 70, "orientation": "horizontal", "knob_size": 12, "track_thickness": 5,
+          "range": { "min": 0, "max": 100 },
+          "slider_colors": { "track": "0x2A3F5A", "knob": "0xFFD700", "fill": "0x997700" } },
+
+        { "type": "label", "name": "LblVol",
+          "x": 0, "y": 0, "w": 90, "h": 20,
+          "color": "0x888888", "text": "Volume", "bg_color": "0x162031",
+          "align": "MGUI_ALIGN_TOP_LEFT", "align_offset": { "x": 8, "y": 60 } },
+        { "type": "slider", "name": "SlVol",
+          "x": 8, "y": 82, "w": 148, "h": 18, "color": "0x162031",
+          "value": 50, "orientation": "horizontal", "knob_size": 12, "track_thickness": 5,
+          "range": { "min": 0, "max": 100 },
+          "slider_colors": { "track": "0x2A3F5A", "knob": "0xA855F7", "fill": "0x661199" } }
+      ]
+    },
+
+    {
+      "type": "box", "name": "ActivityCard",
+      "x": 152, "y": 160, "w": 164, "h": 132,
+      "color": "0x162031",
+      "corner": { "radius": 8, "filled": true },
+      "border": { "color": "0x243550", "width": 1 },
+      "children": [
+        { "type": "label", "name": "LblActivity",
+          "x": 0, "y": 0, "w": 90, "h": 20,
+          "color": "0xFF6B35", "text": "Activity", "bg_color": "0x162031",
+          "align": "MGUI_ALIGN_TOP_LEFT", "align_offset": { "x": 8, "y": 6 } },
+
+        { "type": "label", "name": "LblCpu",
+          "x": 8, "y": 26, "w": 38, "h": 18,
+          "color": "0x888888", "text": "CPU", "bg_color": "0x162031" },
+        { "type": "progress_bar", "name": "PbCpu",
+          "x": 50, "y": 26, "w": 106, "h": 22, "color": "0x0D1B2A",
+          "range": { "min": 0, "max": 100 }, "value": 65,
+          "orientation": "horizontal", "show_percentage": true, "text_on_bar": true,
+          "bar_color": "0x00D4FF" },
+
+        { "type": "label", "name": "LblBat",
+          "x": 8, "y": 52, "w": 38, "h": 18,
+          "color": "0x888888", "text": "Bat", "bg_color": "0x162031" },
+        { "type": "progress_bar", "name": "PbBat",
+          "x": 50, "y": 52, "w": 106, "h": 22, "color": "0x0D1B2A",
+          "range": { "min": 0, "max": 100 }, "value": 82,
+          "orientation": "horizontal", "show_percentage": true, "text_on_bar": true,
+          "bar_color": "0x00FF88" },
+
+        { "type": "label", "name": "LblRam",
+          "x": 8, "y": 78, "w": 38, "h": 18,
+          "color": "0x888888", "text": "RAM", "bg_color": "0x162031" },
+        { "type": "progress_bar", "name": "PbRam",
+          "x": 50, "y": 78, "w": 106, "h": 22, "color": "0x0D1B2A",
+          "range": { "min": 0, "max": 100 }, "value": 40,
+          "orientation": "horizontal", "show_percentage": true, "text_on_bar": true,
+          "bar_color": "0xFF4757" },
+
+        { "type": "label", "name": "LblNet",
+          "x": 8, "y": 104, "w": 38, "h": 18,
+          "color": "0x888888", "text": "Net", "bg_color": "0x162031" },
+        { "type": "progress_bar", "name": "PbNet",
+          "x": 50, "y": 104, "w": 106, "h": 22, "color": "0x0D1B2A",
+          "range": { "min": 0, "max": 100 }, "value": 28,
+          "orientation": "horizontal", "show_percentage": true, "text_on_bar": true,
+          "bar_color": "0xFFD700" }
+      ]
+    },
+
+    {
+      "type": "box", "name": "GaugeCard",
+      "x": 318, "y": 28, "w": 160, "h": 200,
+      "color": "0x162031",
+      "corner": { "radius": 8, "filled": true },
+      "border": { "color": "0x243550", "width": 1 },
+      "children": [
+        { "type": "label", "name": "LblGauge",
+          "x": 0, "y": 0, "w": 90, "h": 20,
+          "color": "0xA855F7", "text": "Power Load", "bg_color": "0x162031",
+          "align": "MGUI_ALIGN_TOP_LEFT", "align_offset": { "x": 8, "y": 6 } },
+        { "type": "arc", "name": "ArcGauge",
+          "x": 0, "y": 24, "w": 104, "h": 104, "color": "0x162031",
+          "align": "MGUI_ALIGN_TOP_CENTER", "align_offset": { "x": 0, "y": 24 },
+          "angles": { "start": -120, "end": 120 },
+          "arc_thickness": 12, "arc_radius": 46,
+          "rounded_ends": true, "interactive": true,
+          "value": 65, "range": { "min": 0, "max": 100 },
+          "arc_knob_size": 25,
+          "arc_colors": { "background": "0x2A3F5A", "progress": "0xA855F7" } },
+        { "type": "label", "name": "LblGaugeSub",
+          "x": 0, "y": 0, "w": 120, "h": 24,
+          "color": "0x888888", "text": "drag to adjust",
+          "bg_color": "0x162031",
+          "align": "MGUI_ALIGN_BOTTOM_CENTER", "align_offset": { "x": 0, "y": -10 } }
+      ]
+    },
+
+    {
+      "type": "box", "name": "ModeCard",
+      "x": 318, "y": 230, "w": 160, "h": 60,
+      "color": "0x162031",
+      "corner": { "radius": 8, "filled": true },
+      "border": { "color": "0x243550", "width": 1 },
+      "children": [
+        { "type": "label", "name": "LblMode",
+          "x": 0, "y": 0, "w": 80, "h": 20,
+          "color": "0x00D4FF", "text": "Mode", "bg_color": "0x162031",
+          "align": "MGUI_ALIGN_TOP_LEFT", "align_offset": { "x": 8, "y": 5 } },
+        { "type": "dropdown", "name": "DdMode",
+          "x": 8, "y": 26, "w": 144, "h": 30, "color": "0x2A3F5A",
+          "items": ["Normal", "Performance", "Eco", "Sleep"],
+          "selected": 0, "item_height": 28, "max_visible": 4,
+          "dd_font_color": "0xFFFFFF" }
+      ]
+    }
+  ]
+}
