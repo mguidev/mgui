@@ -1,5 +1,5 @@
 #/*
- * mgui.dev- mgui_common_defs.h
+ * mgui.dev- mgui_interface.h
  * Licensed under the MIT License.
  * See LICENSE file for details.
  */
